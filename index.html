@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tjekliste før du tager et lån – Credio</title>
+<meta name="description" content="Gratis tjekliste før du tager et lån: ÅOP, samlet tilbagebetaling, vilkår, budget og kreditaftale. Kan udskrives. Fra Credio.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="favicon.png" type="image/png">
+<style>
+:root{--navy:#383b83;--blue:#5681ad;--blue-l:#e8eff8;--ink:#161a33;--paper:#f4f6fb;--muted:#5b6078;--line:#dde2ee;--white:#fff;--ok:#1f7a3a;--okbg:#e8f6ec;--err:#9b1c1c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--navy);color:#fff;padding:14px 20px;border-bottom:4px solid var(--blue)}
+header .wrap,main,footer .wrap{max-width:780px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:#fff;text-decoration:none;font-size:1.1rem}
+.brand img{width:36px;height:36px;border-radius:8px;display:block;background:#fff}
+main{padding:28px 20px 56px}
+h1{font-size:1.65rem;line-height:1.25;margin:0 0 10px}
+h2{font-size:1.12rem;margin:0 0 10px}
+.lead{color:var(--muted);margin:0 0 22px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 18px}
+.grid{display:grid;gap:14px}
+@media(min-width:620px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}}
+label{display:block;font-size:.85rem;font-weight:700;margin:0 0 6px}
+.hint{display:block;font-weight:500;color:var(--muted);font-size:.78rem;margin-top:2px}
+input[type=number],select{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,button:focus{outline:2px solid var(--blue);outline-offset:2px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0}
+button{appearance:none;border:0;border-radius:10px;padding:12px 18px;font:700 16px/1.2 inherit;font-family:inherit;cursor:pointer}
+button.main{background:var(--navy);color:#fff}
+button.sec{background:#e6e9f3;color:var(--ink)}
+#result{display:none}#result.show{display:block}
+.figs{display:grid;gap:10px;margin:0 0 12px}
+@media(min-width:540px){.figs{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.fig{background:var(--paper);border-radius:10px;padding:12px 14px}
+.fig.hl{background:var(--blue-l);border:1px solid #c9d8ec}
+.fig .k{display:block;font-size:.78rem;color:var(--muted)}
+.fig .v{display:block;font-size:1.3rem;font-weight:750;margin-top:2px;font-variant-numeric:tabular-nums}
+.note{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.warn{font-size:.92rem;background:#fff7e0;border:1px solid #ecd9a0;border-radius:10px;padding:10px 12px;margin:0 0 18px}
+.error{color:var(--err);font-size:.92rem}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+ul.chk{list-style:none;margin:0;padding:0}
+ul.chk li{margin:0;border-bottom:1px solid var(--line)}
+ul.chk li:last-child{border-bottom:0}
+ul.chk label{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:1rem;margin:0;padding:11px 2px;cursor:pointer}
+ul.chk input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--navy)}
+.bar{height:10px;background:#e6e9f3;border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;width:0;background:var(--navy);transition:width .2s}
+a{color:var(--navy)}
+a.home{font-weight:700}
+footer{border-top:1px solid var(--line);padding:18px 20px 28px;color:var(--muted);font-size:.88rem}
+@media print{header,.actions,footer{display:none}body{background:#fff}.card{border:0;padding:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="brand"><img src="favicon.png" width="36" height="36" alt="">Credio</span></div></header>
+<main>
+<h1>Tjekliste før du tager et lån</h1>
+<p class="lead">Gå punkterne igennem, før du sammenligner og siger ja til et lån. Dine afkrydsninger gemmes kun i din egen browser.</p>
+<p class="warn"><strong>Det koster penge at låne penge.</strong> Værktøjet regner kun på de tal, du selv indtaster. Resultatet er vejledende, ikke et tilbud, en kreditvurdering eller rådgivning, og det erstatter ikke oplysningerne i en konkret kreditaftale.</p>
+<div class="card"><div class="bar" aria-hidden="true"><i id="bar"></i></div><p class="note" id="count" aria-live="polite"></p></div>
+<div class="card"><h2>Før du sammenligner</h2><ul class="chk">
+<li><label><input type="checkbox" data-i="0"><span>Jeg har overvejet, om lånet er nødvendigt.</span></label></li>
+<li><label><input type="checkbox" data-i="1"><span>Jeg sammenligner tilbud med samme lånebeløb og samme løbetid.</span></label></li>
+<li><label><input type="checkbox" data-i="2"><span>Jeg har fundet ÅOP (årlige omkostninger i procent) for hvert tilbud.</span></label></li>
+<li><label><input type="checkbox" data-i="3"><span>Jeg har set den samlede tilbagebetaling for hvert tilbud, ikke kun renten.</span></label></li>
+</ul></div>
+<div class="card"><h2>Vilkårene</h2><ul class="chk">
+<li><label><input type="checkbox" data-i="4"><span>Jeg har tjekket debitorrenten og om den er fast eller variabel.</span></label></li>
+<li><label><input type="checkbox" data-i="5"><span>Jeg har tjekket etableringsomkostninger og eventuelle løbende gebyrer.</span></label></li>
+<li><label><input type="checkbox" data-i="6"><span>Jeg ved, om jeg kan indfri lånet før tid, og hvad det eventuelt koster.</span></label></li>
+<li><label><input type="checkbox" data-i="7"><span>Jeg har set, hvad løbetiden betyder for både ydelsen og den samlede tilbagebetaling.</span></label></li>
+<li><label><input type="checkbox" data-i="8"><span>Jeg ved, om det jeg har set er et generelt eksempel eller mit eget tilbud.</span></label></li>
+<li><label><input type="checkbox" data-i="9"><span>Jeg har tjekket, om og hvor længe jeg kan fortryde aftalen.</span></label></li>
+</ul></div>
+<div class="card"><h2>Dit budget</h2><ul class="chk">
+<li><label><input type="checkbox" data-i="10"><span>Jeg har regnet på mit rådighedsbeløb: indkomst minus faste udgifter.</span></label></li>
+<li><label><input type="checkbox" data-i="11"><span>Jeg har tjekket, at ydelsen kan være i budgettet.</span></label></li>
+<li><label><input type="checkbox" data-i="12"><span>Jeg har tænkt over, om jeg stadig kan betale, hvis min økonomi ændrer sig.</span></label></li>
+<li><label><input type="checkbox" data-i="13"><span>Jeg har gennemgået mine faste udgifter og eksisterende lån.</span></label></li>
+</ul></div>
+<div class="card"><h2>Før du siger ja</h2><ul class="chk">
+<li><label><input type="checkbox" data-i="14"><span>Jeg har læst hele kreditaftalen og betingelserne.</span></label></li>
+<li><label><input type="checkbox" data-i="15"><span>Jeg ved, at en ansøgning ikke er en garanti for godkendelse, fordi långiveren foretager sin egen vurdering.</span></label></li>
+<li><label><input type="checkbox" data-i="16"><span>Jeg ved, at et sammenligningssite kan være reklamefinansieret og ikke nødvendigvis dækker hele markedet.</span></label></li>
+</ul></div>
+<div class="actions"><button type="button" class="main" id="print">Udskriv</button><button type="button" class="sec" id="reset">Nulstil</button></div>
+
+<p>Læs, hvad ÅOP betyder, hos Credio: <a class="home" href="https://credio.dk/hvad-er-aaop/">credio.dk/hvad-er-aaop/</a> · Flere guider til lån og privatøkonomi: <a class="home" href="https://credio.dk/">Credio</a></p>
+</main>
+<footer><div class="wrap">Et gratis værktøj fra Credio. Alt regnes i din browser, og intet sendes til en server. Credio er reklamefinansieret og kan modtage provision via links til samarbejdspartnere.</div></footer>
+<script>
+const fmt0=new Intl.NumberFormat('da-DK',{maximumFractionDigits:0});
+const fmt2=new Intl.NumberFormat('da-DK',{minimumFractionDigits:2,maximumFractionDigits:2});
+const kr=v=>fmt0.format(Math.round(v))+' kr.';
+const pct=v=>fmt2.format(v)+' %';
+function num(id){const v=document.getElementById(id).value.replace(',','.');return v===''?0:Number(v);}
+
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const KEY='credio-laan-tjekliste';
+function update(){const n=boxes.filter(b=>b.checked).length;document.getElementById('bar').style.width=(100*n/boxes.length)+'%';
+  document.getElementById('count').textContent=n+' af '+boxes.length+' punkter gennemgået';
+  try{localStorage.setItem(KEY,JSON.stringify(boxes.map(b=>b.checked)));}catch(e){}}
+try{const s=JSON.parse(localStorage.getItem(KEY)||'[]');boxes.forEach((b,i)=>{b.checked=!!s[i];});}catch(e){}
+boxes.forEach(b=>b.addEventListener('change',update));
+document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);update();});
+document.getElementById('print').addEventListener('click',()=>window.print());
+update();
+
+</script>
+</body>
+</html>
